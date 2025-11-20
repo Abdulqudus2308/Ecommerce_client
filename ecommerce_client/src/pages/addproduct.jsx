@@ -33,7 +33,7 @@ const AddProductPage = () => {
         }
 
 
-        fetch("http://localhost:8080/products/", {
+        fetch("https://ecommmerce-api.onrender.com/products/", {
         method: "POST",
         headers: { token: "Bearer " + adminToken},
         body: formData

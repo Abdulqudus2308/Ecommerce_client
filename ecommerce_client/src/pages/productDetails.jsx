@@ -13,7 +13,7 @@ const ProductDetailsPage = () => {
     const adminToken = window.sessionStorage.getItem("admintk");
 
     useEffect(() => {
-           fetch("http://localhost:8080/products/" + params.id)
+           fetch("https://ecommmerce-api.onrender.com/products/" + params.id)
            .then(res => res.json())
            .then(response => {
             console.log(response)

@@ -11,7 +11,7 @@ const ProductPage = () => {
     const navigate = useNavigate();
 
     useEffect(() => {
-       fetch("http://localhost:8080/products")
+       fetch("https://ecommmerce-api.onrender.com/products")
        .then(res => res.json())
        .then(response => {
         if (response.type === "error") {
@@ -23,7 +23,7 @@ const ProductPage = () => {
        .catch(err => {Toast.fire({icon: "error", title: "Network error"})
         .then(() => navigate("/"))
        })
-    }, [])
+    }, [navigate])
     return (
         <>
             <Header/>
